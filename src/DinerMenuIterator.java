@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 
-public class DinerMenuIterator implements Iterator{
+public class DinerMenuIterator implements Iterator<MenuItem>{
 
     public DinerMenuIterator(ArrayList<MenuItem> items){
 

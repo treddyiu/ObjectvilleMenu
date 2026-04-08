@@ -1,4 +1,4 @@
-public class PancakeHouseMenuIterator implements Iterator{
+public class PancakeHouseMenuIterator implements Iterator<MenuItem>{
     @Override
     public boolean hasNext() {
         return false;
