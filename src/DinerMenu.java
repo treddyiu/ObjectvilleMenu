@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+import java.util.Iterator;
 
 public class DinerMenu implements Iterators{
     static final int MAX_ITEMS = 6;

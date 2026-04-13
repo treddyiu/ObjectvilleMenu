@@ -1,6 +1,7 @@
 import java.util.ArrayList;
+import java.util.Iterator;
 
-public class PancakeHouseMenuIterator implements Iterator{
+public class PancakeHouseMenuIterator implements Iterator {
     ArrayList<MenuItem> menu;
     int position;
 
@@ -23,5 +24,15 @@ public class PancakeHouseMenuIterator implements Iterator{
         MenuItem ans = menu.get(position);
         position += 1;
         return ans;
+    }
+
+    @Override
+    public void remove(){
+        if (position <= 0){
+            throw new IllegalStateException("Can't remove an item until at least one next has been used!");
+        } else{
+            menu.remove(position - 1);
+            position -= 1;
+        }
     }
 }
