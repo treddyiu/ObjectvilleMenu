@@ -3,10 +3,12 @@ import java.util.Iterator;
 public class Waitress {
     private PancakeHouseMenu p_menu;
     private DinerMenu d_menu;
+    private CafeMenu cafeMenu;
 
-    public Waitress(PancakeHouseMenu pancakeMenu, DinerMenu dinerMenu){
+    public Waitress(PancakeHouseMenu pancakeMenu, DinerMenu dinerMenu, CafeMenu cafeMenu){
         this.p_menu = pancakeMenu;
         this.d_menu = dinerMenu;
+        this.cafeMenu = cafeMenu;
     }
 
 
@@ -29,6 +31,8 @@ public class Waitress {
         printItems(p_menu.createIterator());
         System.out.println("\nLUNCH (Array)");
         printItems(d_menu.createIterator());
+        System.out.println("\nCAFE(HashMap)");
+        printItems(cafeMenu.createIterator());
 
     }
 
