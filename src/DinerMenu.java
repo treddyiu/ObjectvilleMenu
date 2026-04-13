@@ -5,8 +5,14 @@ public class DinerMenu implements Iterators{
     static final int MAX_ITEMS = 6;
     int numberOfItems = 0;
     MenuItem[] menuItems;
+    boolean alternating;
+
+    public void setAlternating(boolean alternating) {
+        this.alternating = alternating;
+    }
 
     public DinerMenu() {
+        alternating = false;
         menuItems = new MenuItem[MAX_ITEMS];
 
         addItem("Vegetarian BLT", "(Fakin') Bacon with lettuce & tomato on whole wheat", 2.99);
@@ -32,6 +38,11 @@ public class DinerMenu implements Iterators{
 
     @Override
     public Iterator createIterator() {
-        return new DinerMenuIterator(menuItems);
+        if(alternating){
+            return new AlternatingDinerMenuIterator(menuItems);
+        } else{
+            return new DinerMenuIterator(menuItems);
+        }
+
     }
 }

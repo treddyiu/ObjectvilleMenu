@@ -6,7 +6,11 @@ public class Main {
         DinerMenu dinerMenu = new DinerMenu();
         CafeMenu cafeMenu = new CafeMenu();
         Waitress waitress = new Waitress(pancakeHouseMenu, dinerMenu, cafeMenu);
+        Waitress waitress2 = new Waitress(pancakeHouseMenu, dinerMenu, cafeMenu);
         waitress.printMenu();
+        dinerMenu.setAlternating(true);
+        waitress2.printMenu();
+
 
     }
 
