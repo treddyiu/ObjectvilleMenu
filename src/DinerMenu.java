@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 
-public class DinerMenu implements Menu{
+public class DinerMenu implements Iterators{
     static final int MAX_ITEMS = 6;
     int numberOfItems = 0;
     MenuItem[] menuItems;
@@ -30,7 +30,7 @@ public class DinerMenu implements Menu{
 
 
     @Override
-    public Iterator<MenuItem> createIterator() {
-        return new DinerMenuIterator(new ArrayList<>());
+    public Iterator createIterator() {
+        return new DinerMenuIterator(menuItems);
     }
 }

@@ -1,7 +1,6 @@
 import java.util.ArrayList;
-import java.util.Iterator;
 
-public class PancakeHouseMenu implements Menu{
+public class PancakeHouseMenu implements Iterators{
     ArrayList<MenuItem> menuItems;
 
     public PancakeHouseMenu() {
@@ -22,8 +21,9 @@ public class PancakeHouseMenu implements Menu{
         return menuItems;
     }
 
+
     @Override
-    public Iterator<MenuItem> createIterator() {
-        return new PancakeHouseMenuIterator();
+    public Iterator createIterator() {
+        return new PancakeHouseMenuIterator(menuItems);
     }
 }

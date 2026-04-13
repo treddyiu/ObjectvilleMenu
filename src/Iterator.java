@@ -1,4 +1,4 @@
-public interface Iterator<T> {
+public interface Iterator {
     boolean hasNext();
-    Object next();
+    Object next(); //want it to be general for all kinds of iterators
 }
