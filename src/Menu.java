@@ -1,14 +1,16 @@
 import java.util.ArrayList;
+import java.util.Iterator;
 
 public class Menu extends MenuComponent{
-    private ArrayList<MenuComponent> menuComponents = new ArrayList<>();
+    private ArrayList<MenuComponent> menuComponents;
     private String name;
     private String description;
 
-    public Menu(String name, String description, ArrayList<MenuComponent> lst){
+
+    public Menu(String name, String description){
         this.name = name;
         this.description = description;
-        this.menuComponents = lst;
+        this.menuComponents = new ArrayList<>();
     }
 
     @Override
@@ -36,7 +38,20 @@ public class Menu extends MenuComponent{
         return menuComponents.get(index);
     }
 
-    //unsure on implementing Composite
+
+
+    @Override
+    public void print(){
+        System.out.println("Menu Name: " + getName());
+        System.out.println("Menu Description: " + getDescription());
+        System.out.println("----------------------------");
+
+        Iterator<MenuComponent> iterator = menuComponents.iterator();
+        while(iterator.hasNext()){
+            MenuComponent component = iterator.next();
+            component.print();
+        }
+    }
 
 
 

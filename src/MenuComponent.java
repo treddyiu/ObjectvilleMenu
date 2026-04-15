@@ -27,8 +27,17 @@ public abstract class MenuComponent {
         throw new UnsupportedOperationException();
     }
 
+    public boolean isVegetarian() {
+        throw new UnsupportedOperationException();
+    }
 
     public ArrayList<MenuItem> getItems() {
         throw new UnsupportedOperationException();
     }
+
+    public void print(){
+
+    };
+
+
 }
